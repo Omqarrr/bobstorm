@@ -1,5 +1,8 @@
 # 🐙 bob_squad — GitHub Issue → IBM Bob AI Automated IT Troubleshooter
 
+<img width="1917" height="887" alt="image" src="https://github.com/user-attachments/assets/64ff4b75-715e-4630-8f0e-b0918c42e8d7" />
+
+
 > **Zero-touch IT incident triage.** When an engineer files a GitHub Issue describing an infrastructure problem, `bob_squad` automatically analyzes it with IBM Bob Shell and posts a structured expert troubleshooting response back as a comment — no human intervention required.
 
 ---
